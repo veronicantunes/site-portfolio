@@ -208,12 +208,12 @@ function Footer() {
                 LinkedIn
               </a>
               <a
-                href="mailto:contato@veronicantunes.com.br"
+                href="mailto:veronicantunesf@gmail.com"
                 className="text-sm flex items-center gap-2 transition-colors duration-300 hover:text-[#FF5722]"
                 style={{ color: "#555555" }}
               >
                 <Mail size={14} />
-                contato@veronicantunes.com.br
+                veronicantunesf@gmail.com
               </a>
             </div>
           </div>
