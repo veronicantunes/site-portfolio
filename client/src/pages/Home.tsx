@@ -46,13 +46,13 @@ const impactItems = [
   },
   {
     icon: BarChart3,
-    metric: "~22%",
-    text: "Redução no tempo de decisão de investimento com métricas executivas",
+    metric: "7 semanas",
+    text: "Até a decisão de investimento no Laboratório de IA, com 35+ ferramentas avaliadas",
   },
   {
     icon: Briefcase,
     metric: "~30%",
-    text: "Redução de retrabalho com Quarter Plannings e OKR Syncs",
+    text: "Redução de retrabalho com readequação de rituais e Quarter Planning",
   },
 ];
 
@@ -65,6 +65,7 @@ const experiences = [
     highlights: [
       "Liderei gestão estratégica de portfólio que aumentou aderência aos OKRs em 35%",
       "Viabilizei decisão de investimento em projeto de IA com elevação de produtividade em fluxos críticos de ~60%",
+      "Reduzi de ~58% para ~3% o escopo alterado no meio do trimestre em um trem de entrega, com gestão de planejado vs realizado e decisões orientadas por métricas",
       "Estruturei portfólio executivo usando Jira e Confluence para governança trimestral",
       "Consolidei KPIs de produto e portfólio em dashboards no Power BI",
     ],
@@ -76,7 +77,6 @@ const experiences = [
     highlights: [
       "Estabeleci implementação de práticas ágeis que aumentou clareza de objetivos em ~40%",
       "Reduzi retrabalho em ~30% após readequação de rituais e Quarter Planning",
-      "Aumentei velocidade de entrega dos times em ~20% por meio de práticas de priorização",
       "Promovi visibilidade de valor que elevou a satisfação dos stakeholders",
     ],
   },
@@ -85,8 +85,7 @@ const experiences = [
     company: "Globo",
     period: "Abr 2021 - Abr 2023",
     highlights: [
-      "Coordenei implementação de práticas ágeis que aumentou previsibilidade de entrega em ~30%",
-      "Reduzi lead time das sprints em ~21% com readequação de cerimônias e fluxos",
+      "Implantei previsões com simulação de Monte Carlo, com ~30% de previsibilidade de entrega",
       "Alinhei OKRs de time que aumentaram entrega de valor em ~25%",
     ],
   },

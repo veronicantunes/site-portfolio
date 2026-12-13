@@ -23,7 +23,7 @@ const impactMetrics = [
   { number: "66%", label: "Redução de lead time", desc: "de 3 meses para 1 mês por cena" },
   { number: "35+", label: "Ferramentas avaliadas", desc: "em 7 semanas de experimentação" },
   { number: "65", label: "Stakeholders engajados", desc: "incluindo C-level" },
-  { number: "R$5M", label: "Economia documentada", desc: "framework informou decisão de adoção (ref. pública Mobile Time)" },
+  { number: "R$5M", label: "Economia projetada", desc: "potencial mapeado em otimizações de fluxo (ref. pública Mobile Time)" },
 ];
 
 const contextCards = [
@@ -65,7 +65,7 @@ const deliverables = [
 const results = [
   { label: "Redução de lead time por cena", value: "66%", type: "metric" },
   { label: "Ferramentas avaliadas em 7 semanas", value: "35+", type: "metric" },
-  { label: "Economia documentada (ref. pública)", value: "R$5M", type: "metric" },
+  { label: "Economia projetada (ref. pública)", value: "R$5M", type: "metric" },
   { label: "Perceberam ganho de produtividade", value: "73%", type: "positive" },
   { label: "Dispostos a integrar IA no trabalho", value: "67%", type: "positive" },
   { label: "Relataram carga cognitiva alta", value: "60%", type: "warning" },
