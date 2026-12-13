@@ -42,7 +42,7 @@ const impactItems = [
   {
     icon: TrendingUp,
     metric: "~60%",
-    text: "Elevação de produtividade com produto estratégico 100% baseado em IA",
+    text: "Ganho de produtividade em fluxos críticos com o Laboratório de IA",
   },
   {
     icon: BarChart3,
@@ -77,7 +77,6 @@ const experiences = [
     highlights: [
       "Estabeleci implementação de práticas ágeis que aumentou clareza de objetivos em ~40%",
       "Reduzi retrabalho em ~30% após readequação de rituais e Quarter Planning",
-      "Promovi visibilidade de valor que elevou a satisfação dos stakeholders",
     ],
   },
   {
@@ -91,7 +90,7 @@ const experiences = [
   },
   {
     role: "UX Writer",
-    company: "Globo (via Stormgroup)",
+    company: "Globo (via Grupo Storm)",
     period: "Mai 2020 - Abr 2021",
     highlights: [
       "Conduzi discovery que identificou problemas estruturais de usabilidade",
@@ -223,7 +222,7 @@ function HeroSection() {
             className="flex flex-wrap gap-x-6 gap-y-1 mb-10 max-w-2xl"
           >
             {[
-              "+10 anos em gestão de produto e portfólio",
+              "+10 anos em produtos digitais",
               "Value Stream enterprise (60+ pessoas)",
               "100+ OKRs geridos em 3 camadas",
               "Portfólio com 4 iniciativas de IA",
@@ -600,7 +599,7 @@ function CasesSection() {
                 <div className="relative overflow-hidden aspect-[16/10]">
                   <img
                     src={CASE_PORTFOLIO_IMG}
-                    alt="Case Portfolio de Produtos"
+                    alt="Case Portfólio de Produtos"
                     className="w-full h-full object-cover grayscale-[30%]"
                     loading="lazy"
                   />
@@ -623,7 +622,7 @@ function CasesSection() {
                 </div>
                 <div className="p-6">
                   <h3 className="font-serif text-lg mb-2" style={{ color: "#555555", fontWeight: 700 }}>
-                    Estruturação de Portfolio de Produtos Digitais
+                    Estruturação de Portfólio de Produtos Digitais
                   </h3>
                   <p className="text-[15px] leading-relaxed" style={{ color: "#999999" }}>
                     Como estruturei a governança de portfólio para alinhar investimentos a OKRs e aumentar previsibilidade de entrega em ambiente enterprise.

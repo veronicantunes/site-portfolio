@@ -18,7 +18,7 @@ function AppRouter() {
       <Route path="/case-ia" component={CaseIA} />
       <Route path="/case-portfolio" component={() => (
         <CasePlaceholder
-          title="Estruturação de Portfolio de Produtos Digitais"
+          title="Estruturação de Portfólio de Produtos Digitais"
           badge="Gestão | Estratégia"
           description="Como estruturar e governar um portfólio de produtos digitais em ambiente enterprise, alinhando investimentos a OKRs estratégicos e maximizando ROI."
         />

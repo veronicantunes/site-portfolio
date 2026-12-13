@@ -177,7 +177,7 @@ function Footer() {
               </Link>
               <Link href="/case-portfolio">
                 <span className="text-sm transition-colors duration-300 hover:text-[#FF5722]" style={{ color: "#555555" }}>
-                  Case: Portfolio de Produtos
+                  Case: Portfólio de Produtos
                 </span>
               </Link>
               <Link href="/case-okrs">
