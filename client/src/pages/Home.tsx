@@ -76,6 +76,7 @@ const experiences = [
     highlights: [
       "Estabeleci implementação de práticas ágeis que aumentou clareza de objetivos em ~40%",
       "Reduzi retrabalho em ~30% após readequação de rituais e Quarter Planning",
+      "Reduzi de ~58% para ~3% o escopo alterado no meio do trimestre em um trem de entrega, com gestão de planejado vs realizado e decisões orientadas por métricas",
       "Promovi visibilidade de valor que elevou a satisfação dos stakeholders",
     ],
   },
@@ -84,6 +85,7 @@ const experiences = [
     company: "Globo",
     period: "Abr 2021 - Abr 2023",
     highlights: [
+      "Implantei previsões com simulação de Monte Carlo, com ~30% de previsibilidade de entrega",
       "Alinhei OKRs de time que aumentaram entrega de valor em ~25%",
     ],
   },
