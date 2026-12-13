@@ -59,6 +59,17 @@ const impactItems = [
 /* ─── Experience data ─── */
 const experiences = [
   {
+    role: "Senior Product Owner",
+    company: "Globo",
+    period: "Jun 2026 - Atual",
+    highlights: [
+      "Assumi a gestão de produto na virada de um sistema legado com 10+ anos de operação",
+      "Conduzo a evolução de um serviço de IA de apoio à gestão de talentos artísticos",
+      "Mantenho o OKR de experiência do talento artístico: -10% em acionamentos ao suporte via chatbot com IA",
+      "Sustento conversão acima de 90% no cadastro de estrangeiros do portal de captação",
+    ],
+  },
+  {
     role: "Enterprise Agile Coach",
     company: "Globo",
     period: "Mai 2024 - Ago 2025",
@@ -196,9 +207,9 @@ function HeroSection() {
             className="text-xs uppercase tracking-[0.2em] font-sans font-normal mb-6 mt-6"
             style={{ color: "#FF5722" }}
           >
-            Product & Innovation Leader | Transformação Digital
+            Product Owner Sênior | Product Manager
             <br />
-            Agilidade Enterprise | IA Aplicada 
+            Portfólio · OKRs & Métricas · IA Aplicada
           </motion.p>
 
           {/* Tagline */}
@@ -209,9 +220,7 @@ function HeroSection() {
             className="font-serif italic text-xl md:text-2xl mb-4"
             style={{ color: "#555555", fontWeight: 400 }}
           >
-            Conecto estratégia, inovação e execução
-            <br />
-            para acelerar valor do negócio
+            Conecto estratégia de negócio, times de tecnologia e as pessoas que usam o produto
           </motion.p>
 
           {/* Subtitle - improved distribution */}
