@@ -8,7 +8,6 @@ import { useScrollReveal } from "@/hooks/useScrollReveal";
 import { Link } from "wouter";
 import {
   ArrowLeft,
-  ArrowRight,
   ChevronRight,
   Package,
   Search,
@@ -562,14 +561,6 @@ export default function CaseIA() {
                   style={{ borderColor: "#E0E0E0", color: "#555555" }}
                 >
                   <ArrowLeft size={16} /> Voltar para home
-                </span>
-              </Link>
-              <Link href="/case-portfolio">
-                <span
-                  className="inline-flex items-center gap-2 px-6 py-3 text-sm font-sans uppercase tracking-[0.1em] transition-all duration-300 hover:gap-3"
-                  style={{ backgroundColor: "#FF5722", color: "#FFFFFF" }}
-                >
-                  Ver próximo case <ArrowRight size={16} />
                 </span>
               </Link>
             </div>
