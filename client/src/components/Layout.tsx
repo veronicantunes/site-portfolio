@@ -151,9 +151,6 @@ function Footer() {
             >
               Verônica Antunes<span style={{ color: "#FF5722" }}>.</span>
             </span>
-            <p className="mt-3 text-sm leading-relaxed" style={{ color: "#666666" }}>
-              Disponível para oportunidades em Product
-            </p>
           </div>
 
           {/* Links */}
@@ -173,16 +170,6 @@ function Footer() {
               <Link href="/case-ia">
                 <span className="text-sm transition-colors duration-300 hover:text-[#FF5722]" style={{ color: "#555555" }}>
                   Case: Laboratório de IA
-                </span>
-              </Link>
-              <Link href="/case-portfolio">
-                <span className="text-sm transition-colors duration-300 hover:text-[#FF5722]" style={{ color: "#555555" }}>
-                  Case: Portfólio de Produtos
-                </span>
-              </Link>
-              <Link href="/case-okrs">
-                <span className="text-sm transition-colors duration-300 hover:text-[#FF5722]" style={{ color: "#555555" }}>
-                  Case: OKRs Enterprise
                 </span>
               </Link>
             </div>
